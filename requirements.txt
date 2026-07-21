@@ -1,0 +1,8 @@
+tensorflow>=2.16
+datasets>=2.19
+flask>=3.0
+pillow>=10.0
+numpy>=1.26
+matplotlib>=3.8
+werkzeug>=3.0
+huggingface_hub>=0.23
